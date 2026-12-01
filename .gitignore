@@ -4,4 +4,5 @@ details.json
 data/stats.json
 julkaisuteksti.txt
 *.mp4
+public/beat.wav
 .DS_Store

@@ -7,8 +7,9 @@
   "scripts": {
     "postinstall": "node scripts/ensure-stats.js",
     "stats": "python3 scripts/analytics.py",
-    "dev": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts Wrapped out/wrapped.mp4",
+    "dev": "python3 scripts/sound.py && remotion studio src/index.ts",
+    "sound": "python3 scripts/sound.py",
+    "render": "python3 scripts/sound.py && remotion render src/index.ts Wrapped out/wrapped.mp4",
     "check": "tsc -p tsconfig.json"
   },
   "dependencies": {

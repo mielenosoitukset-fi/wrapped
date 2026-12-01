@@ -26,7 +26,9 @@ npm run render
   julkisessa rajapinnassa. Älä koskaan lisää tiedostoon yksityishenkilöiden nimiä äläkä vie sitä versionhallintaan.
 - `data/settings.json`: pienkeräyksen tiedot. Aseta `show: false`, kun keräys ei ole käynnissä.
 
-Videossa ei ole ääntä. Lisää musiikki vain, jos sen käyttöön on oikeus.
+Äänenä on oma rumpuraita, jonka `scripts/sound.py` syntetisoi alusta asti (ei näytteitä eikä
+muiden musiikkia). Rummut osuvat kohtausten vaihtoihin; jos muutat kestoja, päivitä `SECTIONS`.
+Lisää muuta musiikkia vain, jos sen käyttöön on oikeus.
 
 ## Lisenssi
 

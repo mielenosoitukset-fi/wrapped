@@ -1,5 +1,5 @@
 import React from "react";
-import { Series } from "remotion";
+import { Audio, Series, staticFile } from "remotion";
 import stats from "../data/stats.json";
 import settings from "../data/settings.json";
 import { Accent, color, From, Heading, montserrat, Scene, Text } from "./brand";
@@ -177,6 +177,9 @@ const SCENES: [React.FC, number][] = [
 export const TOTAL_FRAMES = SCENES.reduce((sum, [, frames]) => sum + frames, 0);
 
 export const Wrapped: React.FC = () => (
+  <>
+  {/* Original drum track from scripts/sound.py; scene changes fall on its beats. */}
+  <Audio src={staticFile("beat.wav")} />
   <Series>
     {SCENES.map(([Component, frames], index) => (
       <Series.Sequence key={index} durationInFrames={frames}>
@@ -184,4 +187,5 @@ export const Wrapped: React.FC = () => (
       </Series.Sequence>
     ))}
   </Series>
+  </>
 );
