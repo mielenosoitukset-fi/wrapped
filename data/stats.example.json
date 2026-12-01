@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "year": 2026,
+    "generated_at": "example data, not real",
+    "deduped_events": 100,
+    "raw_demo_documents": 104
+  },
+  "totals": {
+    "demonstrations": 100,
+    "cities": 8
+  },
+  "top_month": {
+    "month": "2026-05",
+    "count": 18
+  },
+  "months": [
+    4,
+    5,
+    8,
+    9,
+    18,
+    6,
+    3,
+    7,
+    12,
+    11,
+    10,
+    7
+  ],
+  "top_cities": [
+    {
+      "city": "Helsinki",
+      "count": 50
+    },
+    {
+      "city": "Tampere",
+      "count": 18
+    },
+    {
+      "city": "Turku",
+      "count": 12
+    },
+    {
+      "city": "Oulu",
+      "count": 8
+    },
+    {
+      "city": "Jyväskylä",
+      "count": 6
+    }
+  ],
+  "top_organizations": {
+    "by_demo_count": {
+      "name": "Esimerkkiyhdistys",
+      "count": 12
+    }
+  },
+  "top_demos_by_views": [
+    {
+      "title": "Esimerkkimielenosoitus 1",
+      "date": "2026-01-15",
+      "city": "Helsinki",
+      "views": 520
+    },
+    {
+      "title": "Esimerkkimielenosoitus 2",
+      "date": "2026-02-15",
+      "city": "Helsinki",
+      "views": 440
+    },
+    {
+      "title": "Esimerkkimielenosoitus 3",
+      "date": "2026-03-15",
+      "city": "Helsinki",
+      "views": 360
+    },
+    {
+      "title": "Esimerkkimielenosoitus 4",
+      "date": "2026-04-15",
+      "city": "Helsinki",
+      "views": 280
+    },
+    {
+      "title": "Esimerkkimielenosoitus 5",
+      "date": "2026-05-15",
+      "city": "Helsinki",
+      "views": 200
+    }
+  ]
+}

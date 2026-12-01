@@ -1,0 +1,7 @@
+node_modules/
+out/
+details.json
+data/stats.json
+julkaisuteksti.txt
+*.mp4
+.DS_Store
